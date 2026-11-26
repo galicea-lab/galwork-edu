@@ -14,7 +14,7 @@ const WizardDocAdd = () => {
 
   if (!auth.user?.username) {
     // bez keycloakConfig LoginPage używa domyślnej konfiguracji
-    // biblioteki (realms/lab, klient lab) zamiast realmu aplikacji.
+    // biblioteki zamiast realmu i klienta z konfiguracji aplikacji.
     return <LoginPage keycloakConfig={{ keycloak: CONFIG.keycloak, keycloak_client: CONFIG.keycloak_client }} />
   }
 
